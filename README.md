@@ -115,10 +115,12 @@ Helps speed up development
 Requires manual refinement for best quality
 
 📁 Project Structure
+
 tests/
 │-- register.spec.js
 │-- login.spec.js
 │-- catalog.spec.js
+
 📸 Screenshots
 
 <img width="1083" height="813" alt="Screenshot 2026-03-13 161927" src="https://github.com/user-attachments/assets/2512dd8d-bf3f-4b81-8f7c-c036b4f88a8f" />
